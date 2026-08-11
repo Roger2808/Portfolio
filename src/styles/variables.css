@@ -1,0 +1,73 @@
+/* ============================================================================
+   DESIGN TOKENS
+   ============================================================================
+   Cambia la apariencia completa del sitio editando estas variables.
+   Están agrupadas por color, tipografía, espaciado, bordes y transiciones.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: superficies (escala de grises neutros, no blanco/negro puro) --- */
+  --color-background: #121316;
+  --color-background-alt: #17181b;
+  --color-surface: #1b1d21;
+  --color-surface-hover: #212327;
+  --color-border: #2a2d33;
+  --color-border-strong: #383c44;
+
+  /* ---- Color: texto ---- */
+  --color-text: #eceef0;
+  --color-text-muted: #9ba0a8;
+  --color-text-faint: #6c7077;
+
+  /* ---- Color: acentos (sutiles, usar con moderación) ---- */
+  --color-accent: #7fb0c9;        /* azul acero apagado — enlaces, foco, detalles */
+  --color-accent-strong: #a7cfe0; /* variante más clara para hover/texto sobre oscuro */
+  --color-accent-warm: #c9a876;   /* dorado apagado — solo para el proyecto destacado */
+
+  /* ---- Estados de proyecto ---- */
+  --color-status-completed: #7fb98a;
+  --color-status-progress: #c9a876;
+  --color-status-archived: #8a8f98;
+
+  /* ---- Tipografía ---- */
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.85rem;
+  --fs-2xl: 2.5rem;
+  --fs-3xl: 3.4rem;
+
+  --lh-tight: 1.15;
+  --lh-normal: 1.55;
+
+  /* ---- Espaciado (escala de 4px) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  /* ---- Layout ---- */
+  --max-width: 1120px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+
+  /* ---- Sombras (mínimas, muy sutiles) ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.28);
+
+  /* ---- Transiciones ---- */
+  --transition-fast: 140ms ease;
+  --transition-normal: 220ms ease;
+}

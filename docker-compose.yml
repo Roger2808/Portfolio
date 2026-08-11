@@ -1,0 +1,12 @@
+# Servicio único, sin base de datos ni dependencias adicionales.
+# Uso:
+#   docker compose up --build
+# El sitio queda disponible en http://localhost:8080
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
